@@ -4,7 +4,7 @@ description: The terms for using Bit Science Games apps and this website.
 ---
 # Terms of Use
 
-**Effective November 13, 2026**
+**Effective December 3, 2026**
 
 These terms apply to the apps published by Jamoke Innovations LLC ("we", "us") as Bit Science Games, and to this website. By downloading or using one of our apps, you agree to them. The first part applies to every app. Below it, each app may have terms of its own, which apply in addition.
 
@@ -64,6 +64,16 @@ Jamoke Innovations LLC, Texas
 - You are responsible for following all laws and rules that apply to you, including firearm, hunting and range regulations.
 
 **Liability.** Without limiting section 4, we are not liable for any shot taken, missed or otherwise affected by the app's results.
+
+### Bit Swarm
+
+**Coins, cores and items.** Coins, cores and the items in Bit Swarm are part of the game. They have no value outside it, cannot be exchanged for money or anything else, and cannot be transferred to another player. Buying them gives you a licence to use them in the game, not ownership. Purchases are made through the App Store or Google Play, under their terms, and refunds are handled by Apple or Google under their policies.
+
+**Your progress.** Progress, coins, cores and items are kept on your device. If the app is deleted, or the device is lost or replaced without a backup, they are lost with it, except purchases, which can be restored from Settings through the store you bought them from.
+
+**Leaderboards.** Scores sent to Game Center or Google Play Games appear to other players under the name you use there. We may remove scores that come from cheating, from modified copies of the game or from faults in it.
+
+**Changes to the game.** We may change, balance or remove levels, upgrades, prices, rewards and other features in updates.
 
 ### Civil Calcs
 

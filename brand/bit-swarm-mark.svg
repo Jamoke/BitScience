@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 110 142" width="550" height="710">
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" stroke="#4FDDF5" stroke-width="2.2" stroke-linejoin="round" fill="#061018">
+    <path d="M44.5 90 L18.75 77.5 L20 87.5 L45.5 110 Z"/>
+    <path d="M61.5 90 L87.25 77.5 L86 87.5 L60.5 110 Z"/>
+    <rect x="16.25" y="72.5" width="4.25" height="17.5" stroke="#CFF6FF"/>
+    <rect x="85.5" y="72.5" width="4.25" height="17.5" stroke="#CFF6FF"/>
+    <path d="M18.4 57.5 V72.5 M87.6 57.5 V72.5" stroke="#CFF6FF" stroke-width="1.6"/>
+    <path d="M47.5 110 L53 137.5 L58.5 110 Z" fill="#F7A35C" stroke="#F98A3C" stroke-width="1.2"/>
+    <path d="M53 5 C47 40 44 80 45.5 107.5 L60.5 107.5 C62 80 59 40 53 5 Z"/>
+    <path d="M53 31.25 L49.25 43.75 L53 58.75 L56.75 43.75 Z" fill="#2B8FA3"/>
+    <path d="M53 74.5 L57.33 77 L57.33 82 L53 84.5 L48.67 82 L48.67 77 Z" stroke="#FFFFFF" stroke-width="1.4"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#4FDDF5" stroke-width="1.4">
+    <circle cx="18.4" cy="50.5" r="2.4"/><circle cx="87.6" cy="50.5" r="2.4"/>
+    <circle cx="10.5" cy="30.5" r="2.4" opacity="0.85"/><circle cx="95.5" cy="30.5" r="2.4" opacity="0.85"/>
+    <circle cx="3" cy="10.75" r="2.4" opacity="0.7"/><circle cx="103" cy="10.75" r="2.4" opacity="0.7"/>
+  </g>
+</svg>

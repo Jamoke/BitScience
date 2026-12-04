@@ -4,14 +4,15 @@ description: How Bit Science Games apps and this website handle your information
 ---
 # Privacy Policy
 
-**Effective November 13, 2026**
+**Effective December 3, 2026**
 
 Bit Science Games apps are published by Jamoke Innovations LLC ("we", "us"). This policy covers those apps and this website. The first part applies to every app. Below it, each app has a section describing exactly what that app does, and that section takes precedence where it says more.
 
 ## The short version
 
-- Our apps do not use accounts or sign-in.
-- Our apps have no ads, no analytics and no tracking. We do not sell or share your information.
+- Our apps have no accounts of their own.
+- Our apps have no ads and no tracking. We do not sell your information.
+- Our utility apps have no analytics. Bit Swarm, a game, sends anonymous play statistics, which you can turn off in its settings; its section below says what they contain.
 - What you create in an app stays on your device.
 - An app goes online only to provide a feature you use, and its section below says exactly what it sends and where.
 - We do not run servers that receive your data from our apps.
@@ -48,6 +49,16 @@ If you email us, we use your message and address only to reply to you.
 
 **Tilt and compass.** The app reads your device's tilt (for the look angle) and compass (for the direction you are facing) when you tap the buttons for them. These readings are used on your device for the calculation and are not sent anywhere or saved.
 
+### Bit Swarm
+
+**On your device.** Bit Swarm saves your progress (levels cleared, stars, best scores, upgrades, quests and badges), your coins, cores and items, and your settings. They are not sent anywhere, except as described below.
+
+**Play statistics.** Unless you turn it off (Settings, Privacy, "Share anonymous play statistics"), the game sends statistics about play to GameAnalytics (gameanalytics.com), an analytics service for games, over an encrypted connection (HTTPS). They say which levels are played and how they go (score, stars, escapes, and whether the level was cleared, lost or left), where coins, cores and items come from and what they are spent on, purchases made (the product, its price and currency), which screens and settings are opened, and when each session starts and ends. With them go a random identifier made for the game when it is installed, the number of sessions and purchases, the game's version, and your device's maker, model and system version. They contain no name, email, account, advertising identifier or location from your device. As with any connection to a website, GameAnalytics also receives your device's IP address, from which it estimates your country. GameAnalytics handles this information for us under the [GameAnalytics privacy policy](https://gameanalytics.com/privacy/). We use it only to see how the game is played and make it better. Turning statistics off stops anything more being sent and discards any not yet sent.
+
+**Purchases.** Coins and cores are sold through the App Store or Google Play. Apple or Google takes the payment under its own terms and privacy policy, and we never see your payment details. The game is told only which product was bought, so it can add it to your wallet, and it checks with the store for purchases to restore when you ask it to.
+
+**Leaderboards.** Infinity's scores and waves, and the daily run's, go to Game Center on iPhone and iPad, or Google Play Games on Android, if you are signed in to it on your device. These are Apple's and Google's services, and your scores and the player name they show are handled under [Apple's privacy policy](https://www.apple.com/legal/privacy/) or [Google's privacy policy](https://policies.google.com/privacy). Nothing is sent if you are not signed in.
+
 ### Civil Calcs
 
 **On your device.** Civil Calcs saves the values you enter in each calculator, your traverse sites, area figures and traffic counts (with the time of each vehicle counted), and your display preferences. They are not sent anywhere.
@@ -60,7 +71,7 @@ If you email us, we use your message and address only to reply to you.
 
 ## Children
 
-Our apps are not directed to children under 13, and we do not knowingly collect information from them. Our apps do not collect personal information from anyone.
+Our apps are not directed to children under 13, and we do not knowingly collect information from them. Our apps ask no one for a name, email or other personal details.
 
 ## Changes to this policy
 
