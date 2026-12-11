@@ -135,6 +135,11 @@ section.feature, section.plain, section.support { padding: 72px 0 0; }
 .phones .video.wide { width: min(100%, 960px); }
 .phones .video.wide::after { top: 50%; width: min(88px, 14%); }
 .phones .video.wide .caption { margin-top: -3%; }
+/* Playing: YouTube's player over the picture's screen (assets/site.js), its place in --sx..--sr. */
+.phones .video .poster { display: block; position: relative; line-height: 0; }
+.phones .video iframe { position: absolute; left: var(--sx); top: var(--sy); width: var(--sw); height: var(--sh);
+  border: 0; border-radius: var(--sr); background: #000; }
+.phones .video.playing::after { display: none; }
 .plain ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px 28px; }
 .plain li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 0; color: #CBD2D5; }
 

@@ -9,14 +9,16 @@ Sources:
     content/apps/<slug>.md                 one per app: details at the top, page below
     products/<slug>/                       that app's icon, mark and screenshots
     brand/                                 the bit science beaker, wordmark and app marks
-    assets/site.css                        the stylesheet, copied as it is
+    assets/site.css, assets/site.js        the stylesheet, and the script that plays videos on
+                                           the page; copied as they are
 
 Adding an app: write content/apps/<slug>.md (copy rifle-calcs.md for the details it needs),
 put its icon and screenshots in products/<slug>/, and build. The home page lists every app
 in content/apps, by `order`.
 
 Rendering images needs Google Chrome. Nothing on the published site loads from anywhere
-else: no web fonts, no scripts, no analytics. The privacy policy says so; keep it true.
+else (no web fonts, no outside scripts, no analytics) until someone presses play on a video,
+which then plays from YouTube's privacy-enhanced mode. The privacy policy says so; keep it true.
 """
 import functools
 import html
@@ -195,6 +197,20 @@ def wide(path):
     return w > h
 
 
+PAD, PHONE_W, WIDE_W = 40, 300, 880  # the frames' clear margin, and the phone's and screen's widths
+
+
+def framed(path):
+    """A framed screenshot's size, and the screen within it: (width, height, (x, y, w, h, radius))."""
+    if wide(path):
+        sw, sh = size(path)
+        w, h = WIDE_W, round(WIDE_W * sh / sw)
+        return w + 2 * PAD, h + 2 * PAD, (PAD, PAD, w, h, w * 0.025)
+    w, h = PHONE_W, round(PHONE_W * 2868 / 1320 * 0.936 + PHONE_W * 0.064)
+    bezel, radius = w * 0.032, w * 0.135
+    return w + 2 * PAD, h + 2 * PAD, (PAD + bezel, PAD + bezel, w - 2 * bezel, h - 2 * bezel, radius - bezel)
+
+
 def svg_file(path, height):
     """An SVG from brand/, resized to a height, ready to inline."""
     text = (ROOT / "brand" / path).read_text()
@@ -241,19 +257,13 @@ def build_images(apps, force):
 
             for shot in app["screens"]:
                 shot_src = src / "screens" / shot
-                framed = dest / "phones" / shot
-                if (force or stale(framed, shot_src)) and wide(shot_src):
-                    pad, w = 40, 880
+                out_shot = dest / "phones" / shot
+                if force or stale(out_shot, shot_src):
+                    fw, fh, _ = framed(shot_src)
                     sw, sh = size(shot_src)
-                    chrome(doc(f'<div style="padding:{pad}px">{screen(shot_src.as_uri(), w, sw / sh)}</div>'),
-                           framed, w + pad * 2, round(w * sh / sw) + pad * 2, scale=2, transparent=True, tmp=tmp)
-                    made.append(framed)
-                elif force or stale(framed, shot_src):
-                    pad, w = 40, 300
-                    h = round(w * 2868 / 1320 * 0.936 + w * 0.064)
-                    chrome(doc(f'<div style="padding:{pad}px">{phone(shot_src.as_uri(), w)}</div>'),
-                           framed, w + pad * 2, h + pad * 2, scale=2, transparent=True, tmp=tmp)
-                    made.append(framed)
+                    art = screen(shot_src.as_uri(), WIDE_W, sw / sh) if wide(shot_src) else phone(shot_src.as_uri(), PHONE_W)
+                    chrome(doc(f'<div style="padding:{PAD}px">{art}</div>'), out_shot, fw, fh, scale=2, transparent=True, tmp=tmp)
+                    made.append(out_shot)
 
             app_icon = dest / "icon.png"
             if force or stale(app_icon, src / app["icon"]):
@@ -282,6 +292,10 @@ def site_url(path):
     return f"https://{SITE['domain']}{path}" if SITE["domain"] else path
 
 
+# Pages with videos play them in place (assets/site.js).
+SCRIPT = '\n<script src="/assets/site.js" defer></script>'
+
+
 def page(title, description, body, path, social="/images/social.png", page_class=""):
     full_title = SITE["name"] if title == SITE["name"] else f"{title} · {SITE['name']}"
     year = date.today().year
@@ -304,7 +318,7 @@ def page(title, description, body, path, social="/images/social.png", page_class
 {f'<link rel="canonical" href="{site_url(path)}">' if SITE["domain"] else ""}
 <link rel="icon" href="/images/icon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css">{SCRIPT if 'data-youtube=' in body else ""}
 </head>
 <body class="{page_class}">
 <header class="top"><div class="wrap">
@@ -390,8 +404,17 @@ def app_page(app):
             img = f'<img src="/images/{slug_}/phones/{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy">'
             if not href:
                 return img
-            cls = "video wide" if wide(ROOT / "products" / slug_ / "screens" / src) else "video"
-            return (f'<a class="{cls}" href="{html.escape(href)}" rel="noopener">{img}'
+            path = ROOT / "products" / slug_ / "screens" / src
+            cls = "video wide" if wide(path) else "video"
+            # A YouTube video plays in its frame's screen when it's pressed (assets/site.js), so
+            # its player sits where the screen is, in fractions of the picture.
+            youtube = re.search(r"(?:youtu\.be/|/shorts/|[?&]v=)([\w-]{11})", href)
+            data = ""
+            if youtube:
+                fw, fh, (x, y, w, h, r) = framed(path)
+                data = (f' data-youtube="{youtube.group(1)}" style="--sx:{100 * x / fw:.3f}%;--sy:{100 * y / fh:.3f}%;'
+                        f'--sw:{100 * w / fw:.3f}%;--sh:{100 * h / fh:.3f}%;--sr:{100 * r / w:.3f}% / {100 * r / h:.3f}%"')
+            return (f'<a class="{cls}" href="{html.escape(href)}" rel="noopener"{data}><span class="poster">{img}</span>'
                     f'<span class="caption">{html.escape(alt)}</span></a>')
         return f'<div class="phones n{len(images)}">{"".join(fig(*i) for i in images)}</div>'
 

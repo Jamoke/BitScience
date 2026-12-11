@@ -31,7 +31,7 @@ If you have chosen in your device's settings to share analytics with app develop
 
 ## This website
 
-This website has no accounts, no cookies and no analytics, and loads nothing from other sites. It is hosted by GitHub Pages, and like any web host, GitHub may log the IP addresses of visitors for security and to keep the service running. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+This website has no accounts, no cookies and no analytics, and loads nothing from other sites until you play a video. Videos play on the page from YouTube, a Google service, in its privacy-enhanced mode (youtube-nocookie.com), and only once you press play: then YouTube receives your IP address and which video you watch, and may store information on your device, under [Google's Privacy Policy](https://policies.google.com/privacy). It is hosted by GitHub Pages, and like any web host, GitHub may log the IP addresses of visitors for security and to keep the service running. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 If you email us, we use your message and address only to reply to you.
 
