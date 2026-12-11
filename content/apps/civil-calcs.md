@@ -5,7 +5,8 @@ summary: Seven civil engineering calculators that draw what they solve, from ope
 icon: icon.png
 mark: civil-calcs-mark.svg
 hero: 01-channel-green.png
-status: Coming soon to the App Store
+status: Available on the App Store
+app_store_url: https://apps.apple.com/us/app/id299436090
 order: 2
 ---
 Civil Calcs puts seven everyday civil engineering calculations in your pocket, and draws each one as you work. Change a value and the answer, the drawing and every readout update at once. There is no calculate button.

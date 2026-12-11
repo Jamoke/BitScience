@@ -64,6 +64,10 @@ def inline(text):
 
 
 IMAGE = re.compile(r"^!\[([^\]]*)\]\(([^)\s]+)\)$")
+# A screenshot that links somewhere, such as a video's poster linking to the video on YouTube:
+# [![alt](poster.png)](https://...). The video plays there, so the site still loads nothing
+# from other sites.
+LINKED_IMAGE = re.compile(r"^\[!\[([^\]]*)\]\(([^)\s]+)\)\]\(([^)\s]+)\)$")
 
 
 def blocks(md):
@@ -91,10 +95,10 @@ def blocks(md):
         elif s == "---":
             flush()
             out.append(("rule", None))
-        elif m := IMAGE.match(s):
+        elif m := IMAGE.match(s) or LINKED_IMAGE.match(s):
             if para or items:
                 flush()
-            images.append((m.group(1), m.group(2)))
+            images.append((m.group(1), m.group(2), m.group(3) if m.re is LINKED_IMAGE else None))
         elif s.startswith("- "):
             if para or images:
                 flush()
@@ -285,7 +289,7 @@ def page(title, description, body, path, social="/images/social.png", page_class
 <div>{svg_file("bit-science-wordmark.svg", 18)}</div>
 <nav><a href="/#apps">Apps</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
 <a href="mailto:{SITE['email']}">{SITE['email']}</a></nav>
-<p class="fine">&copy; {year} {SITE['owner']}. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play, the Google Play logo and Android are trademarks of Google LLC.</p>
+<p class="fine">&copy; {year} {SITE['owner']}. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play, the Google Play logo and Android are trademarks of Google LLC. Amazon, Amazon Appstore and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
 </div></footer>
 </body>
 </html>
@@ -294,7 +298,8 @@ def page(title, description, body, path, social="/images/social.png", page_class
 
 # The stores' own badges, as Apple and Google supply them (assets/badges/, unaltered).
 STORES = (("app_store_url", "app-store", "/assets/badges/app-store.svg", "Download on the App Store"),
-          ("play_store_url", "google-play", "/assets/badges/google-play.png", "Get it on Google Play"))
+          ("play_store_url", "google-play", "/assets/badges/google-play.png", "Get it on Google Play"),
+          ("amazon_url", "amazon", "/assets/badges/amazon-appstore.png", "Available at Amazon Appstore"))
 
 
 def store_buttons(app, links=True):
@@ -351,9 +356,13 @@ def app_page(app):
     slug_ = app["slug"]
 
     def phones(images):
-        figs = "".join(f'<img src="/images/{slug_}/phones/{html.escape(src)}" alt="{html.escape(alt)}" '
-                       f'loading="lazy">' for alt, src in images)
-        return f'<div class="phones n{len(images)}">{figs}</div>'
+        def fig(alt, src, href):
+            img = f'<img src="/images/{slug_}/phones/{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy">'
+            if not href:
+                return img
+            return (f'<a class="video" href="{html.escape(href)}" rel="noopener">{img}'
+                    f'<span class="caption">{html.escape(alt)}</span></a>')
+        return f'<div class="phones n{len(images)}">{"".join(fig(*i) for i in images)}</div>'
 
     # The text before the first heading is the hero's lead; each ## heading starts a section,
     # laid out beside its screenshots when it has any.
@@ -368,7 +377,12 @@ def app_page(app):
         cls = "support" if title.lower() == "support" else ("feature" if shots else "plain")
         if title.lower().startswith("private"):
             cls += " lcd"
-        if shots:
+        if shots and all(href for _, p in shots for *_, href in p):
+            # Videos: a row of them under the text, across the page.
+            art = "".join(phones(p) for _, p in shots)
+            sections.append(f'<section class="{cls} videos"><div class="wrap narrow">{text}</div>'
+                            f'<div class="wrap">{art}</div></section>')
+        elif shots:
             art = "".join(phones(p) for _, p in shots)
             side = " flip" if i % 2 else ""
             sections.append(f'<section class="{cls}{side}"><div class="wrap grid"><div class="text">{text}</div>'

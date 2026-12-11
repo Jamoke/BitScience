@@ -4,7 +4,7 @@ description: How Bit Science Games apps and this website handle your information
 ---
 # Privacy Policy
 
-**Effective December 3, 2026**
+**Effective December 11, 2026**
 
 Bit Science Games apps are published by Jamoke Innovations LLC ("we", "us"). This policy covers those apps and this website. The first part applies to every app. Below it, each app has a section describing exactly what that app does, and that section takes precedence where it says more.
 
@@ -55,9 +55,9 @@ If you email us, we use your message and address only to reply to you.
 
 **Play statistics.** Unless you turn it off (Settings, Privacy, "Share anonymous play statistics"), the game sends statistics about play to GameAnalytics (gameanalytics.com), an analytics service for games, over an encrypted connection (HTTPS). They say which levels are played and how they go (score, stars, escapes, and whether the level was cleared, lost or left), where coins, cores and items come from and what they are spent on, purchases made (the product, its price and currency), which screens and settings are opened, and when each session starts and ends. With them go a random identifier made for the game when it is installed, the number of sessions and purchases, the game's version, and your device's maker, model and system version. They contain no name, email, account, advertising identifier or location from your device. As with any connection to a website, GameAnalytics also receives your device's IP address, from which it estimates your country. GameAnalytics handles this information for us under the [GameAnalytics privacy policy](https://gameanalytics.com/privacy/). We use it only to see how the game is played and make it better. Turning statistics off stops anything more being sent and discards any not yet sent.
 
-**Purchases.** Coins and cores are sold through the App Store or Google Play. Apple or Google takes the payment under its own terms and privacy policy, and we never see your payment details. The game is told only which product was bought, so it can add it to your wallet, and it checks with the store for purchases to restore when you ask it to.
+**Purchases.** Coins and cores are sold through the App Store, Google Play or the Amazon Appstore. Apple, Google or Amazon takes the payment under its own terms and privacy policy, and we never see your payment details. The game is told only which product was bought, so it can add it to your wallet, and it checks with the store for purchases to restore when you ask it to.
 
-**Leaderboards.** Infinity's scores and waves, and the daily run's, go to Game Center on iPhone and iPad, or Google Play Games on Android, if you are signed in to it on your device. These are Apple's and Google's services, and your scores and the player name they show are handled under [Apple's privacy policy](https://www.apple.com/legal/privacy/) or [Google's privacy policy](https://policies.google.com/privacy). Nothing is sent if you are not signed in.
+**Leaderboards.** Infinity's scores and waves, and the daily run's, go to Game Center on iPhone and iPad, or Google Play Games on Android, if you are signed in to it on your device. These are Apple's and Google's services, and your scores and the player name they show are handled under [Apple's privacy policy](https://www.apple.com/legal/privacy/) or [Google's privacy policy](https://policies.google.com/privacy). Nothing is sent if you are not signed in. The Amazon Appstore version has no leaderboards.
 
 ### Civil Calcs
 

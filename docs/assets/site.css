@@ -97,6 +97,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5em 0; }
 .badge.google-play { width: calc(var(--badge) * 566 / 168); height: calc(var(--badge) * 170 / 168); overflow: hidden; }
 .badge.google-play img { height: calc(var(--badge) * 250 / 168); margin: calc(var(--badge) * -40 / 168); }
 .store.soon { background: transparent; color: var(--green); border: 1.5px solid var(--green); }
+/* Amazon's badge is 572 x 168 with its outline at the edge, so it takes the height as it is. */
 
 /* Home: the app list */
 .apps { padding-top: 64px; }
@@ -117,6 +118,18 @@ section.feature, section.plain, section.support { padding: 72px 0 0; }
 .phones { display: flex; gap: 18px; justify-content: center; }
 .phones img { width: min(100%, 330px); }
 .phones.n2 img { width: min(48%, 290px); }
+/* Videos: each poster links to the video on YouTube, with a play button over it. */
+.videos .phones { margin-top: 12px; }
+.phones .video { position: relative; display: block; width: min(32%, 300px); color: var(--text);
+  text-decoration: none; text-align: center; }
+.phones .video img { width: 100%; }
+.phones .video::after { content: ""; position: absolute; left: 50%; top: 46%; width: min(72px, 30%);
+  aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; border: 2px solid var(--green);
+  background: rgba(15, 17, 18, .72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%239ACE51'/%3E%3C/svg%3E") 55% 50% / 42% no-repeat;
+  transition: transform .15s; }
+.phones .video:hover::after { transform: translate(-50%, -50%) scale(1.08); }
+/* The framed poster has a transparent margin of about a tenth of its width; the caption tucks into it. */
+.phones .video .caption { display: block; margin-top: -6%; font-weight: 600; font-size: .95rem; }
 .plain ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px 28px; }
 .plain li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 0; color: #CBD2D5; }
 
