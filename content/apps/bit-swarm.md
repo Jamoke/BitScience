@@ -68,7 +68,11 @@ Questions, bug reports and ideas: [support@jaredjudd.com](mailto:support@jaredju
 
 ### Do I need an account?
 
-No. Your progress is kept on your device. Leaderboards use the Game Center or Google Play Games sign-in your device already has, if you use them.
+No. Your progress is kept on your device. Cloud saves and leaderboards use the iCloud, Game Center or Google Play Games sign-in your device already has, if you use them.
+
+### Does my progress move to a new device?
+
+Yes, on iPhone, iPad and Android, if you're signed in to iCloud or Google Play Games: the game keeps a copy of your progress, coins, cores and items there, and a reinstall or another device picks up where you left off. Settings → Cloud save shows how it's going. The Amazon Appstore version has no cloud saves.
 
 ### Does it work offline?
 
@@ -88,4 +92,4 @@ Yes: Settings, Privacy, "Share anonymous play statistics". The [Privacy Policy](
 
 ### How do I delete my data?
 
-Delete the app. Turning off play statistics stops anything more being sent.
+Delete the app. Its cloud save stays in your own iCloud or Google Play Games account, which we can't see or reach; Google Play Games can delete a game's saved data from its settings. Turning off play statistics stops anything more being sent.

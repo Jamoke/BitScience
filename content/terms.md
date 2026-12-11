@@ -69,7 +69,7 @@ Jamoke Innovations LLC, Texas
 
 **Coins, cores and items.** Coins, cores and the items in Bit Swarm are part of the game. They have no value outside it, cannot be exchanged for money or anything else, and cannot be transferred to another player. Buying them gives you a licence to use them in the game, not ownership. Purchases are made through the App Store, Google Play or the Amazon Appstore, under their terms, and refunds are handled by Apple, Google or Amazon under their policies.
 
-**Your progress.** Progress, coins, cores and items are kept on your device. If the app is deleted, or the device is lost or replaced without a backup, they are lost with it, except purchases, which can be restored from Settings through the store you bought them from.
+**Your progress.** Progress, coins, cores and items are kept on your device, and copied to your iCloud or Google Play Games if you are signed in to it. Without that copy, if the app is deleted, or the device is lost or replaced without a backup, they are lost with it, except purchases, which can be restored from Settings through the store you bought them from. We do not guarantee that a cloud save will be kept or restored.
 
 **Leaderboards.** Scores sent to Game Center or Google Play Games appear to other players under the name you use there. We may remove scores that come from cheating, from modified copies of the game or from faults in it.
 
