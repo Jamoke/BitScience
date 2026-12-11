@@ -18,6 +18,7 @@ in content/apps, by `order`.
 Rendering images needs Google Chrome. Nothing on the published site loads from anywhere
 else: no web fonts, no scripts, no analytics. The privacy policy says so; keep it true.
 """
+import functools
 import html
 import re
 import shutil
@@ -171,6 +172,29 @@ def phone(src_uri, width):
             f'width:{width - bezel * 2:.1f}px;border-radius:{radius - bezel:.1f}px"></div>')
 
 
+def screen(src_uri, width, aspect):
+    """A landscape picture, such as a trailer's poster, on a rounded screen with the phones' rim."""
+    radius = width * 0.025
+    return (f'<div style="width:{width}px;height:{width / aspect:.1f}px;border-radius:{radius:.1f}px;overflow:hidden;'
+            f'box-shadow:0 {width * .03:.0f}px {width * .07:.0f}px rgba(0,0,0,.55);position:relative">'
+            f'<img src="{src_uri}" style="display:block;width:100%;height:100%">'
+            f'<div style="position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 '
+            f'{max(1.5, width * .003):.1f}px #4A5257"></div></div>')
+
+
+@functools.cache
+def size(path):
+    """A picture's width and height, in pixels."""
+    out = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", str(path)],
+                         check=True, capture_output=True, text=True).stdout
+    return tuple(int(v) for v in re.findall(r"pixel(?:Width|Height): (\d+)", out))
+
+
+def wide(path):
+    w, h = size(path)
+    return w > h
+
+
 def svg_file(path, height):
     """An SVG from brand/, resized to a height, ready to inline."""
     text = (ROOT / "brand" / path).read_text()
@@ -218,7 +242,13 @@ def build_images(apps, force):
             for shot in app["screens"]:
                 shot_src = src / "screens" / shot
                 framed = dest / "phones" / shot
-                if force or stale(framed, shot_src):
+                if (force or stale(framed, shot_src)) and wide(shot_src):
+                    pad, w = 40, 880
+                    sw, sh = size(shot_src)
+                    chrome(doc(f'<div style="padding:{pad}px">{screen(shot_src.as_uri(), w, sw / sh)}</div>'),
+                           framed, w + pad * 2, round(w * sh / sw) + pad * 2, scale=2, transparent=True, tmp=tmp)
+                    made.append(framed)
+                elif force or stale(framed, shot_src):
                     pad, w = 40, 300
                     h = round(w * 2868 / 1320 * 0.936 + w * 0.064)
                     chrome(doc(f'<div style="padding:{pad}px">{phone(shot_src.as_uri(), w)}</div>'),
@@ -360,7 +390,8 @@ def app_page(app):
             img = f'<img src="/images/{slug_}/phones/{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy">'
             if not href:
                 return img
-            return (f'<a class="video" href="{html.escape(href)}" rel="noopener">{img}'
+            cls = "video wide" if wide(ROOT / "products" / slug_ / "screens" / src) else "video"
+            return (f'<a class="{cls}" href="{html.escape(href)}" rel="noopener">{img}'
                     f'<span class="caption">{html.escape(alt)}</span></a>')
         return f'<div class="phones n{len(images)}">{"".join(fig(*i) for i in images)}</div>'
 

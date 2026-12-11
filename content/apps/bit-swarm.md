@@ -17,7 +17,9 @@ Thousands of drones move as one. They breathe, fold and scatter when you fire in
 
 Real runs, flown in the game, from the first levels to deep space.
 
-[![Trailer](video-trailer-1.png)](https://www.youtube.com/shorts/1YZng50piw8)
+[![Trailer](video-trailer.png)](https://youtu.be/YuxZDpFqkZI)
+
+[![Short trailer](video-trailer-1.png)](https://www.youtube.com/shorts/1YZng50piw8)
 [![Preview 2](video-preview-2.png)](https://www.youtube.com/shorts/kj0wOM0UOi4)
 [![Preview 3](video-preview-3.png)](https://www.youtube.com/shorts/3Ole6HAUDbo)
 

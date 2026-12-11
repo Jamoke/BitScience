@@ -130,6 +130,11 @@ section.feature, section.plain, section.support { padding: 72px 0 0; }
 .phones .video:hover::after { transform: translate(-50%, -50%) scale(1.08); }
 /* The framed poster has a transparent margin of about a tenth of its width; the caption tucks into it. */
 .phones .video .caption { display: block; margin-top: -6%; font-weight: 600; font-size: .95rem; }
+/* A landscape trailer: across the page, above the phones; its margin is a twentieth of its width. */
+.videos .phones + .phones { margin-top: 28px; }
+.phones .video.wide { width: min(100%, 960px); }
+.phones .video.wide::after { top: 50%; width: min(88px, 14%); }
+.phones .video.wide .caption { margin-top: -3%; }
 .plain ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px 28px; }
 .plain li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 0; color: #CBD2D5; }
 
