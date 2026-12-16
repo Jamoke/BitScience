@@ -42,7 +42,7 @@ SITE = {
     "email": "support@jaredjudd.com",
     # The custom domain, such as "bitsciencegames.com". Set it to write docs/CNAME and give
     # link previews absolute image addresses; empty until the domain is chosen.
-    "domain": "jaredjudd.com",
+    "domain": "bitsciencegames.com",
 }
 
 SLATE, FIELD, GREEN, ORANGE, AMBER, BLUE = "#33383B", "#24282B", "#9ACE51", "#F97A2B", "#F8A621", "#04BAF4"

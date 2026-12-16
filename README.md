@@ -77,6 +77,11 @@ date.
 
 Check GitHub's current documentation for custom domains before relying on these addresses.
 
+The site is at **bitsciencegames.com** (DNS at NameBright). Until 2026-12-15 it was at
+jaredjudd.com, which store listings and old links still use: that domain is now the
+`Jamoke/jaredjudd-website` repository, whose pages forward each old URL to the same page here.
+A new page added here only needs a forward there if old links to it exist.
+
 ## For App Store Connect
 
 - Privacy Policy URL: `https://<domain>/privacy/`
