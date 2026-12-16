@@ -38,8 +38,8 @@ SITE = {
     "name": "Bit Science Games",
     "tagline": "Apps and games from bit science.",
     "intro": "Small, carefully made apps for iPhone, iPad and Android. No accounts, no ads, and no tracking.",
-    "owner": "Jamoke Innovations LLC",
-    "email": "support@jaredjudd.com",
+    "owner": "Bit Science Games LLC",
+    "email": "support@bitsciencegames.com",
     # The custom domain, such as "bitsciencegames.com". Set it to write docs/CNAME and give
     # link previews absolute image addresses; empty until the domain is chosen.
     "domain": "bitsciencegames.com",

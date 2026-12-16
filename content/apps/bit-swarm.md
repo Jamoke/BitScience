@@ -66,7 +66,7 @@ Quests pay coins, cores and items as you go, and badges mark what you've done.
 
 ## Support
 
-Questions, bug reports and ideas: [support@jaredjudd.com](mailto:support@jaredjudd.com). It helps to include your device, its system version and what you were doing when it happened.
+Questions, bug reports and ideas: [support@bitsciencegames.com](mailto:support@bitsciencegames.com). It helps to include your device, its system version and what you were doing when it happened.
 
 ### Do I need an account?
 

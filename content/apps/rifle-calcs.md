@@ -55,7 +55,7 @@ No account, no ads and no tracking. Your rifles and loads stay on your phone. Th
 
 ## Support
 
-Questions, bug reports and feature requests: [support@jaredjudd.com](mailto:support@jaredjudd.com). It helps to include your device, its iOS version, and the profile you were using: rifle, bullet, scope, muzzle velocity and zero.
+Questions, bug reports and feature requests: [support@bitsciencegames.com](mailto:support@bitsciencegames.com). It helps to include your device, its iOS version, and the profile you were using: rifle, bullet, scope, muzzle velocity and zero.
 
 ### Do I need an account?
 

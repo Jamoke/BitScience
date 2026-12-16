@@ -1,6 +1,6 @@
 # Bit Science Games website
 
-The website for the apps published by Jamoke Innovations LLC as Bit Science Games. It is a
+The website for the apps published by Bit Science Games LLC. It is a
 static site, built by `build.py` into `docs/`, which GitHub Pages publishes.
 
 ## Layout
@@ -58,7 +58,7 @@ date.
    repositories.
 2. Push this folder to it:
 
-       git remote add origin git@github.com:Jamoke/BitScience.git
+       git remote add origin git@github.com:<account>/BitScience.git
        git push -u origin main
 
 3. In the repository on GitHub: **Settings > Pages > Build and deployment**. Choose
@@ -67,20 +67,20 @@ date.
    `docs/CNAME`, which tells GitHub Pages the domain.
 5. At your domain's DNS provider:
    - For a subdomain, such as `games.example.com`: a `CNAME` record pointing to
-     `jamoke.github.io`.
+     `<account>.github.io` (the GitHub account's Pages host).
    - For the bare domain, such as `example.com`: `A` records for `185.199.108.153`,
      `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and `AAAA` records for
      `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153` and
-     `2606:50c0:8003::153`. Add a `www` CNAME to `jamoke.github.io` if you want `www` too.
+     `2606:50c0:8003::153`. Add a `www` CNAME to `<account>.github.io` if you want `www` too.
 6. Back in **Settings > Pages**, once the DNS check passes, tick **Enforce HTTPS**. The
    certificate can take a while to be issued.
 
 Check GitHub's current documentation for custom domains before relying on these addresses.
 
-The site is at **bitsciencegames.com** (DNS at NameBright). Until 2026-12-15 it was at
-jaredjudd.com, which store listings and old links still use: that domain is now the
-`Jamoke/jaredjudd-website` repository, whose pages forward each old URL to the same page here.
-A new page added here only needs a forward there if old links to it exist.
+The site is at **bitsciencegames.com** (DNS at NameBright). Until 2026-12-15 it was at another
+domain, which store listings and old links may still use; a separate repository there forwards
+each old URL to the same page here. A new page added here only needs a forward there if old
+links to it exist.
 
 ## For App Store Connect
 

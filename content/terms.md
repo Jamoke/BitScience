@@ -4,9 +4,9 @@ description: The terms for using Bit Science Games apps and this website.
 ---
 # Terms of Use
 
-**Effective December 11, 2026**
+**Effective December 15, 2026**
 
-These terms apply to the apps published by Jamoke Innovations LLC ("we", "us") as Bit Science Games, and to this website. By downloading or using one of our apps, you agree to them. The first part applies to every app. Below it, each app may have terms of its own, which apply in addition.
+These terms apply to the apps published by Bit Science Games LLC ("we", "us"), and to this website. By downloading or using one of our apps, you agree to them. The first part applies to every app. Below it, each app may have terms of its own, which apply in addition.
 
 ## 1. Your licence
 
@@ -46,9 +46,9 @@ These terms are governed by the laws of the State of Texas, United States, excep
 
 ## 10. Contact
 
-Questions about these terms: [support@jaredjudd.com](mailto:support@jaredjudd.com)
+Questions about these terms: [support@bitsciencegames.com](mailto:support@bitsciencegames.com)
 
-Jamoke Innovations LLC, Texas
+Bit Science Games LLC, Texas
 
 ## App-specific terms
 

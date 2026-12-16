@@ -4,9 +4,9 @@ description: How Bit Science Games apps and this website handle your information
 ---
 # Privacy Policy
 
-**Effective December 11, 2026**
+**Effective December 15, 2026**
 
-Bit Science Games apps are published by Jamoke Innovations LLC ("we", "us"). This policy covers those apps and this website. The first part applies to every app. Below it, each app has a section describing exactly what that app does, and that section takes precedence where it says more.
+Bit Science Games apps are published by Bit Science Games LLC ("we", "us"). This policy covers those apps and this website. The first part applies to every app. Below it, each app has a section describing exactly what that app does, and that section takes precedence where it says more.
 
 ## The short version
 
@@ -81,6 +81,6 @@ When an app changes in a way that affects this policy, or we publish a new app, 
 
 ## Contact
 
-Questions about this policy: [support@jaredjudd.com](mailto:support@jaredjudd.com)
+Questions about this policy: [support@bitsciencegames.com](mailto:support@bitsciencegames.com)
 
-Jamoke Innovations LLC, Texas
+Bit Science Games LLC, Texas

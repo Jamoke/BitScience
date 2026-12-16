@@ -61,7 +61,7 @@ No account, no ads, no tracking and no network. Every calculation runs on your d
 
 ## Support
 
-Questions, bug reports and feature requests: [support@jaredjudd.com](mailto:support@jaredjudd.com). It helps to include your device, its iOS version, the calculator you were using and the values you entered.
+Questions, bug reports and feature requests: [support@bitsciencegames.com](mailto:support@bitsciencegames.com). It helps to include your device, its iOS version, the calculator you were using and the values you entered.
 
 ### Do I need an account?
 
