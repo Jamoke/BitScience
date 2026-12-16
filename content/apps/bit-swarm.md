@@ -8,7 +8,7 @@ hero: 01-swarm.png
 status: Available on the App Store, Google Play and the Amazon Appstore
 app_store_url: https://apps.apple.com/us/app/id6837533116
 play_store_url: https://play.google.com/store/apps/details?id=com.bitscience.bitswarm
-amazon_url: https://www.amazon.com/gp/mas/dl/android?p=com.bitscience.bitswarm
+amazon_url: https://www.amazon.com/dp/B0HVPVHC23
 order: 3
 ---
 Thousands of drones move as one. They breathe, fold and scatter when you fire into them, then close in again. Bit Swarm is a vertical arcade shooter drawn in glowing vector light, for iPhone, iPad, Android and Fire tablets.
