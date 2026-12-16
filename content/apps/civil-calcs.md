@@ -5,8 +5,9 @@ summary: Seven civil engineering calculators that draw what they solve, from ope
 icon: icon.png
 mark: civil-calcs-mark.svg
 hero: 01-channel-green.png
-status: Available on the App Store
+status: Available on the App Store and Google Play
 app_store_url: https://apps.apple.com/us/app/id299436090
+play_store_url: https://play.google.com/store/apps/details?id=com.JaredJudd.CivilCalcs
 order: 2
 ---
 Civil Calcs puts seven everyday civil engineering calculations in your pocket, and draws each one as you work. Change a value and the answer, the drawing and every readout update at once. There is no calculate button.
@@ -61,7 +62,7 @@ No account, no ads, no tracking and no network. Every calculation runs on your d
 
 ## Support
 
-Questions, bug reports and feature requests: [support@bitsciencegames.com](mailto:support@bitsciencegames.com). It helps to include your device, its iOS version, the calculator you were using and the values you entered.
+Questions, bug reports and feature requests: [support@bitsciencegames.com](mailto:support@bitsciencegames.com). It helps to include your device, its system version, the calculator you were using and the values you entered.
 
 ### Do I need an account?
 
